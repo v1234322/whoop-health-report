@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-12-14",
-    "recovery": 0,
-    "sleep": 0,
-    "strain": 0,
-    "hrv": 0
-  },
-  {
     "date": "2026-12-15",
     "recovery": 0,
     "sleep": 0,
@@ -43,6 +36,13 @@
   },
   {
     "date": "2026-12-20",
+    "recovery": 0,
+    "sleep": 0,
+    "strain": 0,
+    "hrv": 0
+  },
+  {
+    "date": "2026-12-21",
     "recovery": 0,
     "sleep": 0,
     "strain": 0,
